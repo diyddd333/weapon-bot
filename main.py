@@ -7,7 +7,7 @@ from g4f.client import Client
 
 # --- НАСТРОЙКИ ---
 TOKEN = ""
-MY_CONTACT = "https://t.me/diyd3"
+MY_CONTACT = ""
 
 logging.basicConfig(level=logging.INFO)
 
